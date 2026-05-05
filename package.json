@@ -23,16 +23,16 @@
     "test:nuxt": "vitest run --project nuxt"
   },
   "dependencies": {
-    "@nuxtjs/supabase": "^2.0.4",
+    "@nuxtjs/supabase": "^2.0.6",
     "@primeuix/themes": "^2.0.3",
     "@primevue/nuxt-module": "^4.5.4",
-    "@tailwindcss/vite": "^4.2.2",
-    "nuxt": "^4.4.2",
+    "@tailwindcss/vite": "^4.2.4",
+    "nuxt": "^4.4.4",
     "primeicons": "^7.0.0",
     "tailwindcss": "^4.2.2",
     "vue": "^3.5.31",
     "vue-router": "^5.0.4",
-    "zod": "^4.3.6"
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.15.2",
